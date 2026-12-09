@@ -417,7 +417,7 @@ cmp.setup()
 
 -- Powershell setup for Toggleterm
 local powershell_options = {
-	shell = vim.fn.executable("pwsh") == 1 and "pwsh" or "powershell",
+	shell = "cmd.exe /c pwsh",
 	shellcmdflag = "-NoLogo -NoProfile -ExecutionPolicy RemoteSigned -Command [Console]::InputEncoding=[Console]::OutputEncoding=[System.Text.UTF8Encoding]::new();",
 	shellredir = "-RedirectStandardOutput %s -NoNewWindow -Wait",
 	shellpipe = "2>&1 | Out-File -Encoding UTF8 %s",
